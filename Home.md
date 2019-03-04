@@ -1,6 +1,6 @@
 Welcome to the Receptionist-Drone-with-CV wiki!
 
-![BBM_Logo](https://i.ibb.co/zJTPRqk/bbm.png)
+![BBM_Logo](https://i.ibb.co/164hWN4/Drone-Botones.png)
 
 # Table of contents
 * [Sony Spresense](#sony-spresense)
