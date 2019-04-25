@@ -1,36 +1,42 @@
 Welcome to the Receptionist-Drone-with-CV wiki!
 
-![BBM_Logo](https://i.ibb.co/164hWN4/Drone-Botones.png)
+![Snips_Health](https://i.ibb.co/DCgbjvy/Snipshealth.png)
 
 # Table of contents
-* [Sony Spresense](#sony-spresense)
-* [Drones](#drones)
-* [Arduino IDE](#arduino-ide)
+* [Snips](#snips)
+* [Seeed Studio](#seeed-studio)
+* [Raspberry Pi](#raspberry-pi)
+* [ReSpeaker 2-Mics Pi HAT](#respeaker-2-mics-pi-hat)
+* [NLP](#nlp)
+* [Node-RED](#node-red)
 * [Python](#python)
 * [References](#references)
 
-## Sony Spresense:
-Spresense is a compact development board based on Sony’s power-efficient multicore microcontroller CXD5602. It allows developers to create IoT applications in a very short time and is supported by the Arduino IDE as well as the more advanced NuttX based SDK.
+## Snips:
 
-- Integrated GPS - The embedded GNSS with support for GPS, QZSS and GLONASS enables applications where tracking is required.
-- Hi-res audio output and multi mic inputs - Advanced 192kHz/24 bit audio codec and amplifier for audio output, and support for up to 8 mic input channels.
-- Multicore microcontroller - Spresense is powered by Sony's CXD5602 microcontroller (ARM® Cortex®-M4F × 6 cores), with a clock speed of 156 MHz.
+A complete DIY smart speaker for your home, combining the latest Seeed hardware with the Snips AI Voice Platform, powered by a Raspberry Pi. Explore voice projects from the Snips community and start building with Seeed and Snips today!
+
+![Snips](https://blobscdn.gitbook.com/v0/b/gitbook-28427.appspot.com/o/assets%2F-L5OxUOD7uLDGd059vYc%2F-L_rVeUsT8a9yyNRwjwO%2F-L_rVj2bEqdAdWujY1j9%2FProducts.jpg?alt=media&token=3a2941a7-d602-484f-b7e0-07b45b0c6da1)
+
+## Seeed Studio:
 
 ![Spresense](https://i1.wp.com/makezine.com/wp-content/uploads/2018/12/Spresense_Camera_board.jpg?resize=1200%2C670&strip=all&ssl=1)
 
-## Drones:
+## Raspberry Pi:
 
-A drone, in technological terms, is an unmanned aircraft. Drones are more formally known as unmanned aerial vehicles (UAVs) or unmanned aircraft systems (UASes). Essentially, a drone is a flying robot that can be remotely controlled or fly autonomously through software-controlled flight plans in their embedded systems, working in conjunction with onboard sensors and GPS.
+![Spresense](https://i1.wp.com/makezine.com/wp-content/uploads/2018/12/Spresense_Camera_board.jpg?resize=1200%2C670&strip=all&ssl=1)
 
-In the recent past, UAVs were most often associated with the military, where they were used initially for anti-aircraft target practice, intelligence gathering and then, more controversially, as weapons platforms. Drones are now also used in a wide range of civilian roles ranging from search and rescue, surveillance, traffic monitoring, weather monitoring and firefighting, to personal drones and business drone-based photography, as well as videography, agriculture and even delivery services.
+## ReSpeaker 2-Mics Pi HAT:
 
-![Tello Drone](https://images-na.ssl-images-amazon.com/images/I/71Mu%2Bpnre8L._SX466_.jpg)
+![Spresense](https://i1.wp.com/makezine.com/wp-content/uploads/2018/12/Spresense_Camera_board.jpg?resize=1200%2C670&strip=all&ssl=1)
 
-## Arduino IDE:
+## NLP:
 
-The open-source Arduino Software (IDE) makes it easy to write code and upload it to the board. It runs on Windows, Mac OS X, and Linux. The environment is written in Java and based on Processing and other open-source software. 
+![Spresense](https://i1.wp.com/makezine.com/wp-content/uploads/2018/12/Spresense_Camera_board.jpg?resize=1200%2C670&strip=all&ssl=1)
 
-![ArduinoIDE](https://i.ibb.co/T8LX3gm/ARDUINO-Windows-Store.png)
+## Node-RED:
+
+![Spresense](https://i1.wp.com/makezine.com/wp-content/uploads/2018/12/Spresense_Camera_board.jpg?resize=1200%2C670&strip=all&ssl=1)
 
 ## Python:
 
