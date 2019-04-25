@@ -16,7 +16,7 @@ Welcome to the Snips Health wiki!
 
 What is very special about Snips is that your assistant will be able to understand what you mean, however you formulate it. This is called Natural Language Understanding. The objective is to completely transform the way we interact with technology, using voice as a universal interface. It's the same kind of experience that new devices as Amazon Echo or Google Assistant offer, with the important difference that none of your voice gets sent to the cloud. 100% of the machine learning algorithms required to transform your voice into actionable information runs fully on your device. This is what we call Privacy by Design. Apps can be selected from our app store, available on the Snips Console.
 
-![Snips](https://i.ibb.co/sqYqWJR/snips.jpg)
+![Snips](https://i.ibb.co/SwDT14Z/snips.jpg)
 
 ## Seeed Studio:
 
