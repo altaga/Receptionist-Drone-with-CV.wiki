@@ -5,7 +5,7 @@ Welcome to the Snips Health wiki!
 # Table of contents
 * [Snips](#snips)
 * [Seeed Studio](#seeed-studio)
-* [Raspberry Pi](#raspberry-pi)
+* [Raspberry Pi 3](#raspberry-pi-3)
 * [ReSpeaker 2-Mics Pi HAT](#respeaker-2-mics-pi-hat)
 * [NLP](#nlp)
 * [Node-RED](#node-red)
@@ -62,7 +62,7 @@ Python is an interpreted, high-level, general-purpose programming language. Crea
 
 ![Python](https://www.linuxadictos.com/wp-content/uploads/python-logo-1.jpg)
 
-## References and Documents:
+## References:
 
 Info for the Arduino boards: https://www.arduino.cc/en/Main/Boards
 
