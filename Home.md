@@ -14,13 +14,15 @@ Welcome to the Receptionist-Drone-with-CV wiki!
 
 ## Snips:
 
-A complete DIY smart speaker for your home, combining the latest Seeed hardware with the Snips AI Voice Platform, powered by a Raspberry Pi. Explore voice projects from the Snips community and start building with Seeed and Snips today!
+What is very special about Snips is that your assistant will be able to understand what you mean, however you formulate it. This is called Natural Language Understanding. The objective is to completely transform the way we interact with technology, using voice as a universal interface. It's the same kind of experience that new devices as Amazon Echo or Google Assistant offer, with the important difference that none of your voice gets sent to the cloud. 100% of the machine learning algorithms required to transform your voice into actionable information runs fully on your device. This is what we call Privacy by Design. Apps can be selected from our app store, available on the Snips Console.
 
 ![Snips](https://blobscdn.gitbook.com/v0/b/gitbook-28427.appspot.com/o/assets%2F-L5OxUOD7uLDGd059vYc%2F-L_rVeUsT8a9yyNRwjwO%2F-L_rVj2bEqdAdWujY1j9%2FProducts.jpg?alt=media&token=3a2941a7-d602-484f-b7e0-07b45b0c6da1)
 
 ## Seeed Studio:
 
-![Spresense](https://i1.wp.com/makezine.com/wp-content/uploads/2018/12/Spresense_Camera_board.jpg?resize=1200%2C670&strip=all&ssl=1)
+Seeed is the IoT hardware enabler providing services that empower makers to realize their projects and products. By partnering with technology providers from hardware to the cloud, Seeed offers a wide array of hardware platforms and sensor modules ready to be integrated with existing IoT platforms. With Shenzhen’s extensive and flexible supply chain, Seeed also offers customization and agile manufacturing services, ranging from a single unit to over 10,000 units. Seeed serves the global market from its headquarter in Shenzhen, China, with branch offices in the US and Japan.
+
+![Seeed Studio](https://i.ibb.co/f1QZj9k/logo-2018-horizontal.png)
 
 ## Raspberry Pi:
 
