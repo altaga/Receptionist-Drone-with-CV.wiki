@@ -1,60 +1,36 @@
-Welcome to the Snips Health wiki!
+Welcome to the Receptionist-Drone-with-CV wiki!
 
-![Snips_Health](https://i.ibb.co/DCgbjvy/Snipshealth.png)
+![BBM_Logo](https://i.ibb.co/164hWN4/Drone-Botones.png)
 
 # Table of contents
-* [Snips](#snips)
-* [Seeed Studio](#seeed-studio)
-* [Raspberry Pi 3](#raspberry-pi-3)
-* [ReSpeaker 2-Mics Pi HAT](#respeaker-2-mics-pi-hat)
-* [NLP](#nlp)
-* [Node-RED](#node-red)
+* [Sony Spresense](#sony-spresense)
+* [Drones](#drones)
+* [Arduino IDE](#arduino-ide)
 * [Python](#python)
 * [References](#references)
 
-## Snips:
+## Sony Spresense:
+Spresense is a compact development board based on Sony’s power-efficient multicore microcontroller CXD5602. It allows developers to create IoT applications in a very short time and is supported by the Arduino IDE as well as the more advanced NuttX based SDK.
 
-What is very special about Snips is that your assistant will be able to understand what you mean, however you formulate it. This is called Natural Language Understanding. The objective is to completely transform the way we interact with technology, using voice as a universal interface. It's the same kind of experience that new devices as Amazon Echo or Google Assistant offer, with the important difference that none of your voice gets sent to the cloud. 100% of the machine learning algorithms required to transform your voice into actionable information runs fully on your device. This is what we call Privacy by Design. Apps can be selected from our app store, available on the Snips Console.
+- Integrated GPS - The embedded GNSS with support for GPS, QZSS and GLONASS enables applications where tracking is required.
+- Hi-res audio output and multi mic inputs - Advanced 192kHz/24 bit audio codec and amplifier for audio output, and support for up to 8 mic input channels.
+- Multicore microcontroller - Spresense is powered by Sony's CXD5602 microcontroller (ARM® Cortex®-M4F × 6 cores), with a clock speed of 156 MHz.
 
-![Snips](https://i.ibb.co/SwDT14Z/snips.jpg)
+![Spresense](https://i1.wp.com/makezine.com/wp-content/uploads/2018/12/Spresense_Camera_board.jpg?resize=1200%2C670&strip=all&ssl=1)
 
-## Seeed Studio:
+## Drones:
 
-Seeed is the IoT hardware enabler providing services that empower makers to realize their projects and products. By partnering with technology providers from hardware to the cloud, Seeed offers a wide array of hardware platforms and sensor modules ready to be integrated with existing IoT platforms. With Shenzhen’s extensive and flexible supply chain, Seeed also offers customization and agile manufacturing services, ranging from a single unit to over 10,000 units. Seeed serves the global market from its headquarter in Shenzhen, China, with branch offices in the US and Japan.
+A drone, in technological terms, is an unmanned aircraft. Drones are more formally known as unmanned aerial vehicles (UAVs) or unmanned aircraft systems (UASes). Essentially, a drone is a flying robot that can be remotely controlled or fly autonomously through software-controlled flight plans in their embedded systems, working in conjunction with onboard sensors and GPS.
 
-![Seeed Studio](https://i.ibb.co/f1QZj9k/logo-2018-horizontal.png)
+In the recent past, UAVs were most often associated with the military, where they were used initially for anti-aircraft target practice, intelligence gathering and then, more controversially, as weapons platforms. Drones are now also used in a wide range of civilian roles ranging from search and rescue, surveillance, traffic monitoring, weather monitoring and firefighting, to personal drones and business drone-based photography, as well as videography, agriculture and even delivery services.
 
-## Raspberry Pi 3:
+![Tello Drone](https://images-na.ssl-images-amazon.com/images/I/71Mu%2Bpnre8L._SX466_.jpg)
 
-The Raspberry Pi 3 Model B  is a tiny credit card size computer. Just add a keyboard, mouse, display, power supply, micro SD card with installed Linux Distribution and you'll have a fully fledged computer that can run applications from word processors and spreadsheets to games.
+## Arduino IDE:
 
-As the Raspberry Pi 3 supports HD video, you can even create a media centre with it. The Raspberry Pi 3 Model B is the first Raspberry Pi to be open-source from the get-go, expect it to be the defacto embedded Linux board in all the forums.
+The open-source Arduino Software (IDE) makes it easy to write code and upload it to the board. It runs on Windows, Mac OS X, and Linux. The environment is written in Java and based on Processing and other open-source software. 
 
-![Raspberry Pi](https://i.ibb.co/9yk3Q4C/91z-Su44-34-L-SL1500.jpg)
-
-## ReSpeaker 2-Mics Pi HAT:
-
-ReSpeaker 2-Mics Pi HAT is a dual-microphone expansion board for Raspberry Pi designed for AI and voice applications. This means that you can build a more powerful and flexible voice product that integrates Amazon Alexa Voice Service, Google Assistant, and so on.
-
-![Rehat](https://i.ibb.co/P9Ss0tY/2mics-b.jpg)
-
-## NLP:
-
-Natural Language Processing, usually shortened as NLP, is a branch of artificial intelligence that deals with the interaction between computers and humans using the natural language.
-
-The ultimate objective of NLP is to read, decipher, understand, and make sense of the human languages in a manner that is valuable.
-
-Most NLP techniques rely on machine learning to derive meaning from human languages.
-
-![NLP](https://i.ibb.co/ygJ28X6/1-z-EFTnhzx-A3-FJROcj-Oq-NXg.png)
-
-## Node-RED:
-
-Node-RED is a programming tool for wiring together hardware devices, APIs and online services in new and interesting ways.
-
-It provides a browser-based editor that makes it easy to wire together flows using the wide range of nodes in the palette that can be deployed to its runtime in a single-click.
-
-![Node-RED](https://i.ibb.co/rcgS3cX/node-red.png)
+![ArduinoIDE](https://i.ibb.co/T8LX3gm/ARDUINO-Windows-Store.png)
 
 ## Python:
 
@@ -62,7 +38,7 @@ Python is an interpreted, high-level, general-purpose programming language. Crea
 
 ![Python](https://www.linuxadictos.com/wp-content/uploads/python-logo-1.jpg)
 
-## References:
+## References and Documents:
 
 Info for the Arduino boards: https://www.arduino.cc/en/Main/Boards
 
