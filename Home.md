@@ -1,4 +1,4 @@
-Welcome to the Receptionist-Drone-with-CV wiki!
+Welcome to the Snips Health wiki!
 
 ![Snips_Health](https://i.ibb.co/DCgbjvy/Snipshealth.png)
 
@@ -16,7 +16,7 @@ Welcome to the Receptionist-Drone-with-CV wiki!
 
 What is very special about Snips is that your assistant will be able to understand what you mean, however you formulate it. This is called Natural Language Understanding. The objective is to completely transform the way we interact with technology, using voice as a universal interface. It's the same kind of experience that new devices as Amazon Echo or Google Assistant offer, with the important difference that none of your voice gets sent to the cloud. 100% of the machine learning algorithms required to transform your voice into actionable information runs fully on your device. This is what we call Privacy by Design. Apps can be selected from our app store, available on the Snips Console.
 
-![Snips](https://blobscdn.gitbook.com/v0/b/gitbook-28427.appspot.com/o/assets%2F-L5OxUOD7uLDGd059vYc%2F-L_rVeUsT8a9yyNRwjwO%2F-L_rVj2bEqdAdWujY1j9%2FProducts.jpg?alt=media&token=3a2941a7-d602-484f-b7e0-07b45b0c6da1)
+![Snips](https://i.ibb.co/sqYqWJR/snips.jpg)
 
 ## Seeed Studio:
 
@@ -24,21 +24,37 @@ Seeed is the IoT hardware enabler providing services that empower makers to real
 
 ![Seeed Studio](https://i.ibb.co/f1QZj9k/logo-2018-horizontal.png)
 
-## Raspberry Pi:
+## Raspberry Pi 3:
 
-![Spresense](https://i1.wp.com/makezine.com/wp-content/uploads/2018/12/Spresense_Camera_board.jpg?resize=1200%2C670&strip=all&ssl=1)
+The Raspberry Pi 3 Model B  is a tiny credit card size computer. Just add a keyboard, mouse, display, power supply, micro SD card with installed Linux Distribution and you'll have a fully fledged computer that can run applications from word processors and spreadsheets to games.
+
+As the Raspberry Pi 3 supports HD video, you can even create a media centre with it. The Raspberry Pi 3 Model B is the first Raspberry Pi to be open-source from the get-go, expect it to be the defacto embedded Linux board in all the forums.
+
+![Raspberry Pi](https://i.ibb.co/9yk3Q4C/91z-Su44-34-L-SL1500.jpg)
 
 ## ReSpeaker 2-Mics Pi HAT:
 
-![Spresense](https://i1.wp.com/makezine.com/wp-content/uploads/2018/12/Spresense_Camera_board.jpg?resize=1200%2C670&strip=all&ssl=1)
+ReSpeaker 2-Mics Pi HAT is a dual-microphone expansion board for Raspberry Pi designed for AI and voice applications. This means that you can build a more powerful and flexible voice product that integrates Amazon Alexa Voice Service, Google Assistant, and so on.
+
+![Rehat](https://i.ibb.co/P9Ss0tY/2mics-b.jpg)
 
 ## NLP:
 
-![Spresense](https://i1.wp.com/makezine.com/wp-content/uploads/2018/12/Spresense_Camera_board.jpg?resize=1200%2C670&strip=all&ssl=1)
+Natural Language Processing, usually shortened as NLP, is a branch of artificial intelligence that deals with the interaction between computers and humans using the natural language.
+
+The ultimate objective of NLP is to read, decipher, understand, and make sense of the human languages in a manner that is valuable.
+
+Most NLP techniques rely on machine learning to derive meaning from human languages.
+
+![NLP](https://i.ibb.co/ygJ28X6/1-z-EFTnhzx-A3-FJROcj-Oq-NXg.png)
 
 ## Node-RED:
 
-![Spresense](https://i1.wp.com/makezine.com/wp-content/uploads/2018/12/Spresense_Camera_board.jpg?resize=1200%2C670&strip=all&ssl=1)
+Node-RED is a programming tool for wiring together hardware devices, APIs and online services in new and interesting ways.
+
+It provides a browser-based editor that makes it easy to wire together flows using the wide range of nodes in the palette that can be deployed to its runtime in a single-click.
+
+![Node-RED](https://i.ibb.co/rcgS3cX/node-red.png)
 
 ## Python:
 
